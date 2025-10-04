@@ -1,0 +1,16 @@
+payload:
+  - USER-AGENT,AbemaTV*
+  - USER-AGENT,All4*
+  - USER-AGENT,AppleNews*
+  - USER-AGENT,Disney*
+  - USER-AGENT,Disney+*
+  - USER-AGENT,BBCiPlayer*
+  - USER-AGENT,Spotify*
+  - USER-AGENT,TikTok*
+  - USER-AGENT,YouTube*
+  - USER-AGENT,*youtube*
+  - USER-AGENT,YouTubeMusic*
+  - PROCESS-NAME,com.viu.pad
+  - PROCESS-NAME,com.viu.phone
+  - PROCESS-NAME,com.vuclip.viu
+  - URL-REGEX,^https?:\/\/www\.amazon\.com\/(Amazon-Video|gp\/video)\/

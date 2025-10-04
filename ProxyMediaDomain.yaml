@@ -1,0 +1,35 @@
+payload:
+  - "+.edgedatg.com"
+  - "+.go.com"
+  - ai.google.dev
+  - aistudio.google.com
+  - api.githubcopilot.com
+  - api.groq.com
+  - api.together.xyz
+  - bard.google.com
+  - console.groq.com
+  - copilot-proxy.githubusercontent.com
+  - gemini.google.com
+  - generativelanguage.googleapis.com
+  - sydney.bing.com
+  - "+.ai.azure.com"
+  - "+.anthropic.com"
+  - "+.chatgpt.com"
+  - "+.claude.ai"
+  - "+.oaiusercontent.com"
+  - "+.openai.com"
+  - "+.perplexity.ai"
+  - "+.sora.com"
+  - "+.abema.tv"
+  - "+.amazonvideo.com"
+  - "+.disneyplus.com"
+  - "+.hbomax.com"
+  - "+.hulu.com"
+  - "+.netflix.com"
+  - "+.spotify.com"
+  - "+.tidal.com"
+  - "+.tiktok.com"
+  - "+.twitch.tv"
+  - "+.youtube.com"
+  - "+.ytimg.com"
+  # …（剩下的 DOMAIN / SUFFIX / KEYWORD 都填这里）
